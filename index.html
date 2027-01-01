@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>weather | Deb Sardar</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1><i aria-hidden="true"></i>deb weather</h1>
+      <form>
+        <input
+          id="deb-sardar-city"
+          type="search"
+          placeholder="Search a city"
+          maxlength="85"
+          aria-label="City name"
+          autocomplete="off"
+        /><button>Search</button>
+      </form>
+    </header>
+    <main>
+      <p role="status" id="deb-sardar-status"></p>
+      <section class="deb-sardar-landscape" aria-label="Current weather">
+        <div id="deb-sardar-current"></div>
+      </section>
+      <section id="deb-sardar-outlook" hidden>
+        <h2>5-day forecast</h2>
+        <div id="deb-sardar-days"></div>
+      </section>
+    </main>
+    <footer>
+      <span>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></span
+      ><span>All times are local to the city</span>
+    </footer>
+  </body>
+</html>
